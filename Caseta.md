@@ -1,1 +1,0 @@
-Coses varies per sociotech
