@@ -18,7 +18,8 @@ _"Each year for April Fools’, rather than a prank, we like to create a project
 
 omsk social club, **Facebook stalking as Real Game Play**
 [http://punkisdada.com/deep-intimacy.html](http://punkisdada.com/deep-intimacy.html)
-es va fer una expo al voltant d'un RGP (real game play, que ve de role game play) donat virtualment i IRL on una serie de jugadors recreaven el diàleg de facebook (que va durar 4 mesos).
+
+es va fer una expo al voltant d'un RGP (real game play, que ve de role game play) donat virtualment i IRL on una sèrie de jugadors recreaven un diàleg de facebook (que va durar 4 mesos).
 
 _"GAME_
 _Two roles; the dominant, and the submissive._
